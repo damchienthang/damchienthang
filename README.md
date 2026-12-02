@@ -16,19 +16,11 @@ I'm a Computer Science student at PTIT. I turn business questions into KPIs, dat
 
 ## ✨ Featured Projects
 
-### 🏦 [Banking BI](https://github.com/damchienthang/Credit-Analyst-Bank)
-The data warehouse workstream and built the portfolio dashboard. Our team loaded **2.26 million loan records** into SQL Server, using **1 fact table and 5 dimensions**.
+### 🏦 [Banking BI](https://github.com/damchienthang/Credit-Analyst-Bank) ->
+A business intelligence project for exploring a loan portfolio, tracking credit risk, and monitoring debt recovery.
 
-### 📊 [Student Risk Stratification](https://github.com/damchienthang/Student-Risk-Stratification)
-A project and prepared **32,593 OULAD records**. Our LightGBM model scored **0.8445 macro F1** on the held-out test set.
+### 📊 [Student Risk Stratification](https://github.com/damchienthang/Student-Risk-Stratification) ->
+A machine learning project that groups students by academic risk using assessment results and activity on an online learning platform.
 
-### 🧠 [Sovereign Compliance AI](https://github.com/damchienthang/ibib-vic-2026)
-Vietnam Innovation Challenge 2026 team project.
-
-<details>
-<summary>🗂️ How the compliance database is organized</summary>
-
-- **Staging:** drafts of external regulations, internal policies and ETL logs.
-- **Warehouse:** approved documents, clauses, relationships and embeddings keyed by clause ID.
-
-</details>
+### 🧠 [Sovereign Compliance AI](https://github.com/damchienthang/ibib-vic-2026)v->
+An AI assistant prototype that helps bank staff find relevant regulations, check which version applies, and trace answers back to source documents.
