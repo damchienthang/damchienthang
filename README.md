@@ -1,15 +1,15 @@
 <h1 align="center">Đàm Chiến Thắng</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?size=22&amp;duration=2800&amp;pause=900&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Data+Analytics+%26+Business+Intelligence;SQL+%C2%B7+Power+BI+%C2%B7+Tableau;Data+Modeling+%26+Dashboards" alt="Data Analytics and Business Intelligence" />
+  <img src="https://readme-typing-svg.demolab.com?size=22&amp;duration=2800&amp;pause=900&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Data+Analytics+%26+Business+Intelligence;SQL+%C2%B7+Power+BI+%C2%B7+Tableau;Data+Modeling+%26+Dashboards" alt="Data Analytics and Business Intelligence" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-1E3A5F?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power%20BI-1E3A5F?style=flat-square" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-1E3A5F?style=flat-square" alt="Tableau" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1E3A5F?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <a href="https://www.linkedin.com/in/dam-chien-thang/"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=flat-square" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-EAB308?style=flat-square" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-C2410C?style=flat-square" alt="Tableau" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F766E?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <a href="https://www.linkedin.com/in/dam-chien-thang/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 </p>
 
 I'm a Computer Science student at PTIT. I turn business questions into KPIs, data models and dashboards people can use.
